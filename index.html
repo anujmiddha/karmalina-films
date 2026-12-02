@@ -495,6 +495,7 @@
   .verticals-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,380px)); gap:clamp(20px,3vw,36px); margin-top:clamp(40px,6vw,64px);}
   .vertical-card{border:1px solid var(--line); background:var(--ground-raised);}
   .vertical-card video{display:block; width:100%; aspect-ratio:9 / 16; background:#000; object-fit:cover;}
+  .vertical-card img{display:block; width:100%; height:auto;}
   .vertical-card-caption{padding:18px 20px 20px;}
   .vertical-card-caption h2{font-size:clamp(1.35rem,2.2vw,1.75rem);}
 </style>
@@ -742,6 +743,10 @@
           <article class="vertical-card">
             <video controls playsinline preload="metadata" poster="images/jini-needs-a-job-poster.jpg" aria-label="Jini Needs A Job"><source src="media/jini-needs-a-job.mp4" type="video/mp4">Your browser does not support embedded video.</video>
             <div class="vertical-card-caption"><h2>Jini Needs A Job</h2></div>
+          </article>
+          <article class="vertical-card">
+            <img src="images/superdidi.jpg" alt="SUPERDIDI poster" width="976" height="991" loading="lazy" decoding="async">
+            <div class="vertical-card-caption"><h2>SUPERDIDI</h2></div>
           </article>
         </div>
       </div>
