@@ -64,7 +64,7 @@
     {
       slug:"supermonk", workingTitle:true, title:"SuperMONK", type:"Documentary Feature Film", status:"In Production", founder:"lina",
       format:"Documentary Feature Film | 90 minutes",
-      featured:true, tone:1, heroImage:"images/image-ffebfc68de74133a.webp", poster:"images/supermonk-poster.jpeg",
+      featured:true, tone:1, heroImage:"images/image-ffebfc68de74133a.webp", poster:"images/supermonk-poster.webp",
       stills:["images/image-d2ca7afd901b024d.webp","images/image-f436c4b69c5cbaa8.webp","images/image-3bedf6ab097c6c9a.webp",IMG_THIKSEY],
       stillsPosition:["center 15%","center 20%","center","center"],
       team:[
